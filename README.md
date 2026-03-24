@@ -7,4 +7,4 @@
 
 _En este video, realizamos un recorrido completo por un Dashboard de Seguridad Vial diseñado para analizar la siniestralidad en carreteras federales. Exploramos cómo transformar datos crudos en insights accionables para la toma de decisiones en infraestructura y prevención._
 
-[![Ver video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=iG1l9WdWTgw)
+[![Ver video](https://github.com/gonzalezmendez/Business-Intelligence/blob/image/001.png)](https://www.youtube.com/watch?v=iG1l9WdWTgw)
